@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7b6cb">
+  <title>An Anniversary Surprise for Anjana ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=8">
+</head>
+<body>
+
+  <!-- Background layers: stars + floating hearts/petals (filled by script.js) -->
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+
+  <!-- Opening screen -->
+  <main class="opening" id="opening">
+    <header class="greeting" id="greeting">
+      <h1>My Dear love Anjana.... ❤️</h1>
+      <p>I made something special for you.</p>
+    </header>
+
+    <div class="envelope-wrap" id="envelopeWrap">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="envelope" id="envelope" aria-hidden="true">
+        <div class="env-back"></div>
+        <div class="letter"><span>A</span></div>
+        <div class="pocket"></div>
+        <div class="flap"></div>
+        <div class="seal"></div>
+      </div>
+    </div>
+
+    <button class="open-btn" id="openBtn" type="button">
+      <span>Open Your Surprise 💌</span>
+    </button>
+  </main>
+
+  <!-- Temporary welcome message -->
+  <section class="welcome" id="welcome" aria-live="polite">
+    <p id="welcomeText">Let's celebrate our 1st anniversary....</p>
+  </section>
+
+  <!-- Milestone 2: Birthday celebration -->
+  <section class="celebration" id="celebration" aria-hidden="true">
+    <div class="cele-inner">
+      <h2 class="title" id="bdayTitle" aria-label="HAPPY ANNIVERSARY, My Dearest Love! ❤️">
+        <span class="line" aria-hidden="true">HAPPY ANNIVERSARY,</span>
+        <span class="line" aria-hidden="true">My Dearest Love!</span>
+        <span class="love" aria-hidden="true">❤️</span>
+      </h2>
+
+      <div class="cake-stage" id="cakeStage" aria-hidden="true">
+        <div class="halo"></div>
+        <div class="cake">
+          <svg class="cake-svg" viewBox="0 0 160 152" aria-hidden="true">
+            <defs>
+              <linearGradient id="cgS1" gradientUnits="userSpaceOnUse" x1="18" y1="0" x2="142" y2="0"><stop offset="0" stop-color="#e98fb0"/><stop offset=".14" stop-color="#f8c0d4"/><stop offset=".36" stop-color="#fff4f8"/><stop offset=".58" stop-color="#ffe6ee"/><stop offset=".86" stop-color="#f3adc6"/><stop offset="1" stop-color="#e285a8"/></linearGradient>
+              <linearGradient id="cgS2" gradientUnits="userSpaceOnUse" x1="36" y1="0" x2="124" y2="0"><stop offset="0" stop-color="#e98fb0"/><stop offset=".14" stop-color="#f8c0d4"/><stop offset=".36" stop-color="#fff4f8"/><stop offset=".58" stop-color="#ffe6ee"/><stop offset=".86" stop-color="#f3adc6"/><stop offset="1" stop-color="#e285a8"/></linearGradient>
+              <linearGradient id="cgAO" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#7a2146" stop-opacity="0"/><stop offset="1" stop-color="#7a2146" stop-opacity=".26"/></linearGradient>
+              <radialGradient id="cgTop" cx=".5" cy=".35" r=".75"><stop offset="0" stop-color="#fffefe"/><stop offset=".65" stop-color="#ffecf2"/><stop offset="1" stop-color="#ffd0e0"/></radialGradient>
+              <linearGradient id="cgD1" gradientUnits="userSpaceOnUse" x1="0" y1="70" x2="0" y2="104"><stop offset="0" stop-color="#ffa6c4"/><stop offset="1" stop-color="#e2437a"/></linearGradient>
+              <linearGradient id="cgD2" gradientUnits="userSpaceOnUse" x1="0" y1="34" x2="0" y2="60"><stop offset="0" stop-color="#ffa6c4"/><stop offset="1" stop-color="#e2437a"/></linearGradient>
+              <linearGradient id="cgRib" gradientUnits="userSpaceOnUse" x1="18" y1="0" x2="142" y2="0"><stop offset="0" stop-color="#b92d60"/><stop offset=".35" stop-color="#ff86ab"/><stop offset=".6" stop-color="#e8497f"/><stop offset="1" stop-color="#a82556"/></linearGradient>
+              <radialGradient id="cgPlate" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#fff"/><stop offset=".8" stop-color="#ffe9f1"/><stop offset="1" stop-color="#f8cfdd"/></radialGradient>
+              <radialGradient id="cgBerry" cx=".38" cy=".3" r=".85"><stop offset="0" stop-color="#ff8aa0"/><stop offset=".5" stop-color="#e3244f"/><stop offset="1" stop-color="#a30f35"/></radialGradient>
+              <radialGradient id="cgSh"><stop offset="0" stop-color="#7a2146" stop-opacity=".35"/><stop offset="1" stop-color="#7a2146" stop-opacity="0"/></radialGradient>
+              <clipPath id="cgC1"><path d="M18 70V118A62 10 0 0 0 142 118V70Z"/></clipPath>
+              <clipPath id="cgC2"><path d="M36 34V70A44 7.5 0 0 0 124 70V34Z"/></clipPath>
+              <g id="cgBerryG">
+                <path d="M0 6.4 C-3 5.6 -6.2 .6 -5.4 -2.6 C-4.6 -5.4 -1.6 -5.2 0 -4.2 C1.6 -5.2 4.6 -5.4 5.4 -2.6 C6.2 .6 3 5.6 0 6.4Z" fill="url(#cgBerry)"/>
+                <g fill="#ffe9a8"><ellipse cx="-2.6" cy="-1.4" rx=".45" ry=".7"/><ellipse cx="0" cy="-1" rx=".45" ry=".7"/><ellipse cx="2.6" cy="-1.6" rx=".45" ry=".7"/><ellipse cx="-1.4" cy="1.6" rx=".45" ry=".7"/><ellipse cx="1.6" cy="1.8" rx=".45" ry=".7"/><ellipse cx="0" cy="3.8" rx=".4" ry=".6"/></g>
+                <path d="M0 -4.4L-3.2 -6.6 -1.4 -4.6 -2.6 -7.6 0 -5.4 2.6 -7.6 1.4 -4.6 3.2 -6.6Z" fill="#4fae6b"/>
+                <ellipse cx="-2.4" cy="-1.8" rx="1.1" ry="2" fill="#fff" opacity=".35" transform="rotate(20 -2.4 -1.8)"/>
+              </g>
+            </defs>
+
+            <!-- cake stand -->
+            <ellipse cx="80" cy="146" rx="74" ry="6" fill="url(#cgSh)"/>
+            <ellipse cx="80" cy="145" rx="30" ry="5.5" fill="#f6c9d9"/>
+            <path d="M74 136L72 144H88L86 136Z" fill="#f4bfd1"/>
+            <ellipse cx="80" cy="125" rx="75" ry="13" fill="#e9a4bd"/>
+            <ellipse cx="80" cy="121" rx="75" ry="13" fill="url(#cgPlate)"/>
+            <ellipse cx="80" cy="121.5" rx="65" ry="10.8" fill="none" stroke="#f2b8cc" stroke-width=".6"/>
+
+            <!-- bottom tier -->
+            <g class="g-t1">
+              <path d="M18 70V118A62 10 0 0 0 142 118V70Z" fill="url(#cgS1)"/>
+              <path d="M18 70V118A62 10 0 0 0 142 118V70Z" fill="url(#cgAO)"/>
+              <g clip-path="url(#cgC1)">
+                <path d="M18 70H142V78A62 10 0 0 1 18 78Z" fill="url(#cgD1)"/>
+                <path d="M30.5 81.7V95.7A3.5 3.5 0 0 0 37.5 95.7V81.7ZM48.5 83.9V91.9A3.5 3.5 0 0 0 55.5 91.9V83.9ZM62.5 84.7V102.7A3.5 3.5 0 0 0 69.5 102.7V84.7ZM90.5 84.7V95.7A3.5 3.5 0 0 0 97.5 95.7V84.7ZM106.5 83.7V99.7A3.5 3.5 0 0 0 113.5 99.7V83.7ZM122.5 81.7V90.7A3.5 3.5 0 0 0 129.5 90.7V81.7Z" fill="url(#cgD1)" stroke="#e8568a" stroke-width=".6" stroke-linejoin="round"/>
+                <g fill="#fff" opacity=".4"><ellipse cx="33" cy="89" rx=".9" ry="3.6"/><ellipse cx="65" cy="95" rx=".9" ry="4.6"/><ellipse cx="109" cy="92" rx=".9" ry="3.8"/></g>
+              </g>
+              <path d="M18 106A62 10 0 0 0 142 106V112A62 10 0 0 1 18 112Z" fill="url(#cgRib)"/>
+              <path d="M18 106A62 10 0 0 0 142 106" fill="none" stroke="#ffc1d6" stroke-width=".6" opacity=".8"/>
+              <ellipse cx="80" cy="70" rx="62" ry="10" fill="url(#cgTop)" stroke="#f3b3c9" stroke-width=".7"/>
+              <ellipse cx="80" cy="70" rx="55" ry="7.8" fill="none" stroke="#f1b5cb" stroke-width="6.4" stroke-linecap="round" stroke-dasharray="0.1 7.443"/>
+              <ellipse cx="80" cy="70" rx="55" ry="7.8" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round" stroke-dasharray="0.1 7.443" transform="translate(0 -.5)"/>
+              <path d="M18 118A62 10 0 0 0 142 118" fill="none" stroke="#efb4ca" stroke-width="6.2" stroke-linecap="round" stroke-dasharray="0.1 7.9" transform="translate(0 .6)"/>
+              <path d="M18 118A62 10 0 0 0 142 118" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="0.1 7.9"/>
+              <path d="M80 119C70 111 63 113 63 119C63 126 71 127 80 119Z" fill="#ff7aa2"/>
+              <path d="M80 119C90 111 97 113 97 119C97 126 89 127 80 119Z" fill="#ff7aa2"/>
+              <path d="M79 121L73 131 78 129.5 80 122Z" fill="#d93d73"/>
+              <path d="M81 121L87 131 82 129.5 80 122Z" fill="#d93d73"/>
+              <ellipse cx="80" cy="119" rx="3" ry="3.6" fill="#e8497f"/>
+            </g>
+
+            <!-- top tier -->
+            <g class="g-t2">
+              <path d="M36 34V70A44 7.5 0 0 0 124 70V34Z" fill="url(#cgS2)"/>
+              <path d="M36 34V70A44 7.5 0 0 0 124 70V34Z" fill="url(#cgAO)"/>
+              <g clip-path="url(#cgC2)">
+                <path d="M36 34H124V40A44 7.5 0 0 1 36 40Z" fill="url(#cgD2)"/>
+                <path d="M43.4 41.8V53.8A2.6 2.6 0 0 0 48.6 53.8V41.8ZM57.4 43.7V51.7A2.6 2.6 0 0 0 62.6 51.7V43.7ZM71.4 44.4V60.4A2.6 2.6 0 0 0 76.6 60.4V44.4ZM89.4 44.2V54.2A2.6 2.6 0 0 0 94.6 54.2V44.2ZM103.4 43.05V57.05A2.6 2.6 0 0 0 108.6 57.05V43.05ZM115.4 40.8V48.8A2.6 2.6 0 0 0 120.6 48.8V40.8Z" fill="url(#cgD2)" stroke="#e8568a" stroke-width=".5" stroke-linejoin="round"/>
+                <g fill="#fff" opacity=".4"><ellipse cx="73" cy="54" rx=".7" ry="3.2"/><ellipse cx="105" cy="51" rx=".7" ry="2.6"/></g>
+              </g>
+              <ellipse cx="80" cy="34" rx="44" ry="7.5" fill="url(#cgTop)" stroke="#f3b3c9" stroke-width=".7"/>
+              <ellipse cx="80" cy="34" rx="38" ry="5.6" fill="none" stroke="#f1b5cb" stroke-width="6.2" stroke-linecap="round" stroke-dasharray="0.1 7.02"/>
+              <ellipse cx="80" cy="34" rx="38" ry="5.6" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="0.1 7.02" transform="translate(0 -.5)"/>
+              <path d="M36 70A44 7.5 0 0 0 124 70" fill="none" stroke="#efb4ca" stroke-width="6.2" stroke-linecap="round" stroke-dasharray="0.1 8.2" transform="translate(0 .6)"/>
+              <path d="M36 70A44 7.5 0 0 0 124 70" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="0.1 8.2"/>
+            </g>
+
+            <!-- strawberries and mint -->
+            <g class="g-top">
+              <g fill="#58b27a"><ellipse cx="52" cy="35.5" rx="3.8" ry="1.7" transform="rotate(-30 52 35.5)"/><ellipse cx="108" cy="35.5" rx="3.8" ry="1.7" transform="rotate(30 108 35.5)"/><ellipse cx="68" cy="42.6" rx="3.4" ry="1.5" transform="rotate(20 68 42.6)"/><ellipse cx="92" cy="42.6" rx="3.4" ry="1.5" transform="rotate(-20 92 42.6)"/></g>
+              <use href="#cgBerryG" transform="translate(45 37.5) rotate(-20) scale(1.05)"/>
+              <use href="#cgBerryG" transform="translate(115 37.5) rotate(20) scale(1.05)"/>
+              <use href="#cgBerryG" transform="translate(59 41.2) rotate(-8) scale(1.08)"/>
+              <use href="#cgBerryG" transform="translate(101 41.2) rotate(8) scale(1.08)"/>
+              <use href="#cgBerryG" transform="translate(80 45) scale(1.18)"/>
+            </g>
+          </svg>
+          <div class="candles">
+            <div class="candle" style="--ig:2s;--fl:.9s"><i class="flame"></i></div>
+            <div class="candle" style="--ig:2.25s;--fl:1.2s"><i class="flame"></i></div>
+            <div class="candle" style="--ig:2.5s;--fl:1.05s"><i class="flame"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="sub">Today is all about you, my special person.</p>
+      <p class="wish">May your life always be filled with happiness, laughter and beautiful moments.</p>
+      <!-- Blow-out zone: the three items below take turns in the same spot -->
+      <div class="blow-zone">
+        <button class="open-btn blow-btn" id="blowBtn" type="button"><span>Blow out the candles 🌬️</span></button>
+        <p class="blow-msg swap-hide" id="blowMsg" aria-live="polite"></p>
+        <button class="open-btn more-btn swap-hide" id="moreBtn" type="button"><span>There's More For You ❤️</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Milestone 3: The romantic love letter -->
+  <section class="letter-stage" id="letterStage" aria-hidden="true">
+    <button class="back-link" id="backToCake" type="button">← Back to the cake</button>
+    <div class="l-sparks" id="lSparks" aria-hidden="true"></div>
+
+    <div class="l-inner">
+      <h2 class="l-title" id="lTitle">A Little Letter From My Heart ❤️</h2>
+
+      <div class="envelope-wrap l-env" id="lEnvWrap">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="envelope" aria-hidden="true">
+          <div class="env-back"></div>
+          <div class="letter"><span>A</span></div>
+          <div class="pocket"></div>
+          <div class="flap"></div>
+          <div class="seal"></div>
+        </div>
+      </div>
+
+      <button class="open-btn" id="readBtn" type="button"><span>Read My Letter 💌</span></button>
+
+      <article class="paper" id="paper" aria-label="A love letter for Anjana" hidden>
+        <p class="ln p-greet">Happy 1st anniversary my dearest love, Anjana 💗😚.</p>
+        <p class="ln">Today is not just another day ..it's a celebration of us, our love, and all the beautiful moments we've shared together.</p>
+        <p class="ln">I don't know how to write how to express my feelings</p>
+        <p class="ln">Vanna lai ta dheraii kura haru xan tara kaha bata suru garu</p>
+        <p class="ln">Malai shabda ma bayaan garna ta aaudaina tara aafno man ka vayeka ta prati ko mero bhabana ra hamile sangai bitayeka ti ramaniye pal haru ko barnan garna jadai xu..kripaya maya le padhidinu hola. 🥹💗</p>
+        <p class="ln">Hami boleko kati xitto 1 years pugya thane vayana ..yesto kura garna na aauni manxe sanga bole ko 1 year pugyo xa😅 aati samaya nae ta mero mero pura sansar nae bani sakes .... Malaii aajhai yaad xa ti din haru hami bolda boldaii raat katya bolda boldaii call maii suteko.. thaxa aaba aaja voli dheraii kura hudaina tara kura navaya tero lagi mero maan ma maya aati pani kam vako xaina ra kahelya huni pani xaina .. mero yo maya talaii aaja voli laii matra navayara jiban vari laii nae vairakhni xa .... Tero harak kura ma maile aafulaii maya gareko vetauxu tero gali ma ni maile aafno maya ni veta ko hunxa... Ma ta sanga aati ko maya paresakya ki mero paran jala tara maile talaii birsana sakdaina maya kam garna sakdaina ma aafno paran gumauna sakxu tara talaii kahelya ni gumauna sakdaina aaba aurko juni feri aauda ta vanda thoraii aaglo hight ra aali bolni skill layara taki talaii kahelya ni bore garauna napugu 😅 aru ma navaya ni height chaii leyara nae aauxu 😹 ta aafulaii kahelya ni yaklo nasoches ma sadhaii tero nae side ma hunxu yo duniyaa ta birudha vaya ni ma huni xu tero nae side ma huni xu .... Ta malaii junsukaii bela bolya ni ma tero lagi sadhaii aauni xu i promise.. ma jiban vari tero lagi khada huni xu... Chaii aru hoss nahos tara ma tero lagi harak samaya harak paal junsukaii thau ma tero lagi nae huni xu sanu ..ma aafulaii dheraii vanda dheraii nae bagey mani manxu talaii pako ma .... Yo ma din jiban var nae samjhi rakhxu kina ki aahi tyo paal jo jaba malai talaii paya maile aafno jiban ko harak khusi paya ... Tara sanu i very very sorry talaii dheraii choti disappoint garxu 😭 I am sorry tesko lagi 😭 thank malaii aaja samma pani jhali rako xes thank you very much and love you very very much sanu 💗😚</p>
+        <p class="ln">Ta mero lagi pura sansar vako xes. I weak up , I think of you. When I sleep, i dream of you.. you are in my every small and big thought of mine.</p>
+        <p class="ln">My paran piriya. I know sometimes life feels heavy. Sometimes you feel tired, sad, or alone. In those moments, please remember this one idiot 🥹..you are never alone. I am here. I will always be here for you.</p>
+        <p class="ln">If you are sad, I will sit with you until you smile again.</p>
+        <p class="ln">If you are scared, I will hold your hand and tell you, "Don't worry, I'm here."</p>
+        <p class="ln">If you feel like no one understands you, I will listen to you. Even at 2 AM, even when I am sleepy, I will listen.</p>
+        <p class="ln">I don't want anything from you. I just want to take care of you. I want to be the person who makes your bad days a little lighter, and your good days a little brighter.</p>
+        <p class="ln">You are so precious to me. Your smile is my favourite thing in this world. Your voice is my favourite sound. And your happiness is my biggest dream.</p>
+        <p class="ln">My love, you don't have to be strong all the time. When you are tired of being strong, you can be weak with me. You can cry, you can get angry, you can be silent. I will not leave. I will just love you more.</p>
+        <p class="ln p-sign">Forever yours with all my love, care and support.</p>
+      </article>
+
+      <button class="open-btn l-more swap-hide" id="oneMoreBtn" type="button"><span>One More Surprise ❤️</span></button>
+    </div>
+  </section>
+
+  <!-- ===== MILESTONE 4: A Jar Full of Love ===== -->
+  <section class="jar-stage" id="jarStage" aria-hidden="true">
+    <button class="back-link" id="backToLetter" type="button">← Back to the letter</button>
+    <div class="garland" id="garland" aria-hidden="true">
+      <svg viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0 2Q50 22 100 2"/></svg>
+    </div>
+    <div class="l-sparks" id="jSparks" aria-hidden="true"></div>
+
+    <div class="l-inner j-inner">
+      <div class="j-intro">
+        <h2 class="l-title">A Jar Full of Love ❤️</h2>
+        <p class="j-sub">I collected a few little pieces of my heart for you...</p>
+      </div>
+
+      <div class="jar-area" id="jarArea">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="jar">
+          <!-- back of the glass -->
+          <svg class="jar-back" viewBox="0 0 200 260" aria-hidden="true">
+            <defs>
+              <linearGradient id="jgGlass" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+                <stop offset=".18" stop-color="#ffe3ee" stop-opacity=".22"/>
+                <stop offset=".5" stop-color="#fff" stop-opacity=".1"/>
+                <stop offset=".82" stop-color="#ffd0e1" stop-opacity=".26"/>
+                <stop offset="1" stop-color="#fff" stop-opacity=".55"/>
+              </linearGradient>
+              <radialGradient id="jgFloor" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#7a2146" stop-opacity=".3"/>
+                <stop offset="1" stop-color="#7a2146" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="100" cy="256" rx="84" ry="7" fill="url(#jgFloor)"/>
+            <path d="M52 40H148V60C148 74 178 78 178 106V232Q178 254 156 254H44Q22 254 22 232V106C22 78 52 74 52 60Z" fill="url(#jgGlass)" stroke="#fff" stroke-opacity=".85" stroke-width="1.6"/>
+          </svg>
+
+          <!-- notes are added here by script.js -->
+          <div class="jar-notes" id="jarNotes"></div>
+
+          <!-- front of the glass: reflections, ribbon, lid -->
+          <svg class="jar-front" viewBox="0 0 200 260" aria-hidden="true">
+            <defs>
+              <linearGradient id="jgLid" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#c9628a"/>
+                <stop offset=".3" stop-color="#ffc2d6"/>
+                <stop offset=".55" stop-color="#f08aae"/>
+                <stop offset="1" stop-color="#b4476f"/>
+              </linearGradient>
+              <linearGradient id="jgRib" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#b92d60"/>
+                <stop offset=".35" stop-color="#ff86ab"/>
+                <stop offset=".6" stop-color="#e8497f"/>
+                <stop offset="1" stop-color="#a82556"/>
+              </linearGradient>
+            </defs>
+            <path d="M56 44H144V62C144 78 170 82 170 108V230Q170 246 154 246H46Q30 246 30 230V108C30 82 56 78 56 62Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.2"/>
+            <path d="M36 112C33 150 33 196 38 228" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+            <path d="M41 100C39 106 38 112 38 118" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+            <path d="M166 122C168 156 168 196 164 226" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".4"/>
+            <ellipse cx="100" cy="249" rx="58" ry="3.5" fill="#fff" opacity=".35"/>
+            <path d="M52 47H148M52 53H148" stroke="#fff" stroke-opacity=".55" stroke-width="1.2"/>
+
+            <!-- ribbon and bow -->
+            <rect x="50" y="57" width="100" height="8" rx="1.5" fill="url(#jgRib)"/>
+            <path d="M100 61C86 50 76 56 78 62C80 70 92 68 100 61Z" fill="#ff7aa2"/>
+            <path d="M100 61C114 50 124 56 122 62C120 70 108 68 100 61Z" fill="#ff7aa2"/>
+            <path d="M98 63L90 80 97 76 100 65Z" fill="#d93d73"/>
+            <path d="M102 63L110 80 103 76 100 65Z" fill="#d93d73"/>
+            <ellipse cx="100" cy="61" rx="3.6" ry="4.2" fill="#e8497f"/>
+
+            <!-- lid (lifts off when the jar is tapped) -->
+            <g class="lid">
+              <rect x="48" y="38" width="104" height="6" rx="2.5" fill="#b4476f"/>
+              <rect x="46" y="21" width="108" height="21" rx="5" fill="url(#jgLid)" stroke="#a63a65" stroke-width=".6"/>
+              <path d="M58 24V40M68 24V40M78 24V40M88 24V40M98 24V40M108 24V40M118 24V40M128 24V40M138 24V40" stroke="#fff" stroke-opacity=".22" stroke-width="1.2"/>
+              <path d="M52 25H148" stroke="#fff" stroke-opacity=".6" stroke-width="1.4" stroke-linecap="round"/>
+            </g>
+          </svg>
+
+          <button class="jar-tap" id="jarTap" type="button" aria-label="Tap the jar to open it"></button>
+        </div>
+      </div>
+
+      <p class="j-hint" id="jHint">Tap the jar and discover what's inside 💌</p>
+
+      <div class="j-progress" id="jProgress" aria-live="polite">
+        <div class="j-dots" id="jDots" aria-hidden="true"></div>
+        <p id="jCount">0 of 10 little notes discovered</p>
+      </div>
+
+      <div class="j-final" id="jFinal" hidden>
+        <p>These were just 10 little notes, my love. But if I wrote down every reason you're special to me, this jar would never be big enough. ❤️</p>
+        <button class="open-btn" id="jFinalBtn" type="button"><span>One More Surprise ❤️</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- The note that floats out of the jar and unfolds -->
+  <div class="note-view" id="noteView" aria-hidden="true">
+    <div class="pn-fly" id="pnFly">
+      <article class="pn-card">
+        <p class="pn-num" id="pnNum"></p>
+        <div class="pn-body">
+          <p class="pn-text" id="pnText"></p>
+          <span class="pn-heart" aria-hidden="true">❤️</span>
+        </div>
+        <button class="open-btn pn-btn" id="pnBtn" type="button"><span>Next Little Note ❤️</span></button>
+      </article>
+    </div>
+  </div>
+
+  <!-- ===== MILESTONE 4.5: Our Little Memories (Polaroid scrapbook) ===== -->
+  <section class="mem-stage" id="galleryStage" aria-hidden="true">
+    <button class="back-link" id="memBack" type="button">← Back to the jar</button>
+    <div class="ns-fx" id="memFx" aria-hidden="true"></div>
+    <div class="l-sparks" id="memSparks" aria-hidden="true"></div>
+
+    <div class="l-inner mem-inner">
+      <div class="j-intro">
+        <h2 class="l-title">Our Little Memories ❤️</h2>
+        <p class="j-sub">Every picture holds a little piece of my heart. These moments are precious because they're with you.</p>
+      </div>
+
+      <!-- Polaroids are added here by script.js -->
+      <div class="mem-grid" id="memGrid"></div>
+
+      <button class="open-btn" id="memNextBtn" type="button"><span>One More Surprise ❤️</span></button>
+    </div>
+  </section>
+
+  <!-- Full-screen photo viewer -->
+  <div class="mem-lb" id="memLb" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true" tabindex="-1">
+    <button class="mem-lb-close" id="lbClose" type="button" aria-label="Close photo">✕ Close</button>
+    <figure class="mem-lb-fig" id="lbFig">
+      <div class="mem-lb-ph" id="lbPh"><img id="lbImg" alt="" decoding="async" referrerpolicy="no-referrer" draggable="false"></div>
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <div class="mem-lb-bar">
+      <button class="mem-lb-nav" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+      <p class="mem-lb-count" id="lbCount" aria-live="polite"></p>
+      <button class="mem-lb-nav" id="lbNext" type="button" aria-label="Next photo">›</button>
+    </div>
+  </div>
+
+  <!-- ===== MILESTONE 4.8: A Bouquet For You ===== -->
+  <section class="bq-stage" id="bouquetStage" aria-hidden="true">
+    <button class="back-link" id="bqBack" type="button">← Back to the memories</button>
+    <div class="l-sparks" id="bqSparks" aria-hidden="true"></div>
+    <div class="bq-fall-layer" id="bqFall" aria-hidden="true"></div>
+
+    <div class="l-inner bq-inner">
+      <div class="j-intro">
+        <h2 class="l-title">A Little Surprise For You 💐</h2>
+      </div>
+
+      <div class="bq-wrap" id="bqWrap">
+        <div class="bq-halo" aria-hidden="true"></div>
+        <svg class="bq-svg" viewBox="0 0 300 380" aria-hidden="true">
+          <defs>
+            <linearGradient id="bqLotA" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="-74"><stop offset="0" stop-color="#fff7fa"/><stop offset=".5" stop-color="#ffc9dc"/><stop offset="1" stop-color="#f58cb4"/></linearGradient>
+            <linearGradient id="bqLotB" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="-74"><stop offset="0" stop-color="#ffeef4"/><stop offset=".5" stop-color="#ffb3cf"/><stop offset="1" stop-color="#ee6a9d"/></linearGradient>
+            <linearGradient id="bqLotC" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="-74"><stop offset="0" stop-color="#ffe3ee"/><stop offset=".5" stop-color="#ff9fc2"/><stop offset="1" stop-color="#e0467f"/></linearGradient>
+            <linearGradient id="bqLeaf" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3f9a68"/><stop offset="1" stop-color="#86cf98"/></linearGradient>
+            <linearGradient id="bqBl" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="-17"><stop offset="0" stop-color="#ffb3cf"/><stop offset=".6" stop-color="#ffeef4"/><stop offset="1" stop-color="#fff"/></linearGradient>
+            <linearGradient id="bqPaperB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6d9c6"/><stop offset=".35" stop-color="#fff6ee"/><stop offset=".7" stop-color="#ffeadd"/><stop offset="1" stop-color="#efccb8"/></linearGradient>
+            <linearGradient id="bqPaperL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd0e0"/><stop offset=".55" stop-color="#ff9fc0"/><stop offset="1" stop-color="#ec6b98"/></linearGradient>
+            <linearGradient id="bqPaperR" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc2d8"/><stop offset=".55" stop-color="#f77fa8"/><stop offset="1" stop-color="#d94c7c"/></linearGradient>
+            <linearGradient id="bqRib" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b92d60"/><stop offset=".35" stop-color="#ff86ab"/><stop offset=".6" stop-color="#e8497f"/><stop offset="1" stop-color="#a82556"/></linearGradient>
+            <radialGradient id="bqRoseBase" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#ff9fb8"/><stop offset="1" stop-color="#c92f5e"/></radialGradient>
+            <radialGradient id="bqSh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7a2146" stop-opacity=".3"/><stop offset="1" stop-color="#7a2146" stop-opacity="0"/></radialGradient>
+          </defs>
+          <ellipse cx="150" cy="374" rx="70" ry="7" fill="url(#bqSh)"/>
+
+          <!-- flowers, stems and leaves are drawn here by script.js -->
+          <g id="bqPlants"></g>
+
+          <!-- wrapping paper, ribbon and bow -->
+          <g class="bq-paper">
+            <path d="M54 198 Q100 238 150 234 Q200 238 246 196 L150 376 Z" fill="url(#bqPaperB)"/>
+            <path d="M62 204 Q108 244 150 252 L150 376 Z" fill="url(#bqPaperL)"/>
+            <path d="M238 202 Q192 244 150 252 L150 376 Z" fill="url(#bqPaperR)"/>
+            <path d="M62 204 Q108 244 150 252 Q192 244 238 202" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M150 252 L150 376" stroke="#fff" stroke-opacity=".45" stroke-width="1.2"/>
+            <path d="M104 240 L150 372 M196 238 L150 372" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
+            <g fill="#fff" opacity=".5"><path d="M118 300c-3-3-8 0-5 4l5 5 5-5c3-4-2-7-5-4z"/><path d="M172 322c-3-3-8 0-5 4l5 5 5-5c3-4-2-7-5-4z"/><path d="M138 346c-2-2-6 0-4 3l4 4 4-4c2-3-2-5-4-3z"/><path d="M96 262c-2-2-6 0-4 3l4 4 4-4c2-3-2-5-4-3z"/><path d="M205 270c-2-2-6 0-4 3l4 4 4-4c2-3-2-5-4-3z"/></g>
+            <path d="M98 250 Q150 282 202 250" fill="none" stroke="url(#bqRib)" stroke-width="12" stroke-linecap="round"/>
+            <path d="M98 247 Q150 279 202 247" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.4" stroke-linecap="round"/>
+            <g transform="translate(150 270) scale(1.7) translate(-100 -61)">
+              <path d="M98 63L88 88 96 82 100 65Z" fill="#d93d73"/>
+              <path d="M102 63L112 88 104 82 100 65Z" fill="#d93d73"/>
+              <path d="M100 61C86 50 76 56 78 62C80 70 92 68 100 61Z" fill="#ff7aa2"/>
+              <path d="M100 61C114 50 124 56 122 62C120 70 108 68 100 61Z" fill="#ff7aa2"/>
+              <path d="M100 61C90 55 83 57 83 61" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/>
+              <ellipse cx="100" cy="61" rx="3.6" ry="4.2" fill="#e8497f"/>
+            </g>
+          </g>
+        </svg>
+        <button class="bq-tap" id="bqTap" type="button" aria-label="Tap the bouquet to make it bloom"></button>
+      </div>
+
+      <p class="j-hint bq-hint" id="bqHint">Tap the bouquet ✨</p>
+
+      <div class="bq-msg" id="bqMsg" aria-live="polite">
+        <p class="bq-line1">For my favourite person ❤️</p>
+        <p class="bq-line2">Flowers fade, but what I feel for you never will.</p>
+        <button class="open-btn" id="bqNextBtn" type="button"><span>One More Surprise ❤️</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MILESTONE 5: A Wish For Your Future (night sky + lantern) ===== -->
+  <section class="next-stage wish-stage" id="nextStage" aria-hidden="true">
+    <div class="ns-sky" aria-hidden="true">
+      <div class="ns-stars" id="nsStars"></div>
+      <div class="ns-moon"></div>
+      <div class="ns-cloud" style="--w:70vw;--x:-12vw;--y:16%;--t:46s"></div>
+      <div class="ns-cloud" style="--w:58vw;--x:48vw;--y:34%;--t:58s"></div>
+      <div class="ns-cloud" style="--w:80vw;--x:-20vw;--y:62%;--t:64s"></div>
+      <div class="ns-cloud" style="--w:62vw;--x:40vw;--y:82%;--t:52s"></div>
+    </div>
+    <div class="ns-fx" id="nsHearts" aria-hidden="true"></div>
+    <div class="l-sparks" id="nsSparks" aria-hidden="true"></div>
+
+    <button class="back-link" id="backBtn" type="button">← Back to the bouquet</button>
+
+    <div class="ns-inner">
+      <h2 class="ns-title">Before You Go, There's One Last Thing I Want to Tell You... ❤️</h2>
+
+      <div class="lantern" id="lantern">
+        <button class="lt-btn" id="lanternBtn" type="button" aria-label="Tap the little lantern">
+          <span class="lt-halo"></span>
+          <span class="lt-float">
+            <span class="lt-str"></span>
+            <span class="lt-body">
+              <span class="lt-cap"></span>
+              <span class="lt-flame"></span>
+              <span class="lt-cap lt-base"></span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <p class="ns-hint" id="nsHint">Tap the little lantern ✨</p>
+
+      <article class="paper wish-paper" id="wishPaper" aria-label="An anniversary wish for Anjana" hidden>
+        <p class="ln p-greet">My Dearest Anjana,</p>
+        <p class="ln">I don't know what tomorrow holds, but I hope every tomorrow brings you more happiness, success, peace and reasons to smile.</p>
+        <p class="ln">May all your dreams come true. May you always be surrounded by love.</p>
+        <p class="ln">And no matter how much you grow, never forget that the little girl inside you deserves all the happiness in this world.</p>
+        <p class="ln">Keep believing in yourself. Keep chasing your dreams. And never stop being the beautiful person you are.</p>
+        <p class="ln">Happy Anniversary once again, my favourite person. ❤️</p>
+        <p class="ln p-head">This little world was created just for you.</p>
+        <p class="ln p-sign">With all my love,<br><span>Dipen ❤️</span></p>
+      </article>
+    </div>
+  </section>
+  <!-- ===== end of Milestone 5 HTML ===== -->
+
+  <!-- Music -->
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Unmute music">
+    <i></i><i></i><i></i>
+  </button>
+  <audio id="bgMusic" src="https://raw.githubusercontent.com/shahidipen19-eng/Dipen/main/Anjana.mp3" loop preload="auto"></audio>
+
+  <script src="script.js?v=9"></script>
+</body>
+</html>
